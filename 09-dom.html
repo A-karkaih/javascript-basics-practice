@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DOM</title>
+  </head>
+  <body>
+    <button>Hello</button>
+    <button class="js-button">Second Button</button>
+
+    <script>
+      console.log(document.querySelector("button").innerHTML);
+      document.querySelector("button").innerHTML = "changed";
+      const buttonElement = document.querySelector(".js-button");
+      console.log(buttonElement);
+
+      console.log(String(25) + "-5");
+      console.log("25" - 5);
+      // window > document
+      window.document;
+      window.console;
+      window.alert;
+
+      // document.body.innerHTML = 'Hello, world!';
+      // document.title = 'Good job';
+
+      //   console.log(document.body.innerHTML);
+      //   document.body.innerHTML = '<button>Changed button</button>'
+    </script>
+  </body>
+</html>
