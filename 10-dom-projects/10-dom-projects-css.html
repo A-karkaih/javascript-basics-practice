@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Dom Projects</title>
+  </head>
+  <body>
+    <p>Youtube Subscribe Button</p>
+    <button class="js-subscribe-button subscribe-button" onclick="subscribe()">
+      Subscribe
+    </button>
+    <!--Amazon Shipping  -->
+    <p>Amazon Shipping Calculator.</p>
+    <input
+      type="number"
+      onkeydown="handleCostKeyDown(event)"
+      placeholder="Cost of order"
+      class="js-cost-input cost-input"
+    />
+    <button class="calculate-button" onclick="calculateTotal()">
+      Calculate
+    </button>
+    <p class="js-total-cost"></p>
+
+    <script src="script.js"></script>
+  </body>
+</html>
