@@ -15,7 +15,7 @@ function renderTodoList() {
     <div>${name} </div>
     <div>${dueDate} </div>  
     <button onclick="
-    names.splice(${i},1);
+    todoList.splice(${i},1);
     renderTodoList();
     " class="delete-todo-button" >Delete</button>
     `;

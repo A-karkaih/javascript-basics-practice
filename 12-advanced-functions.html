@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Functions</title>
+</head>
+
+<body>
+
+
+    <script>
+        // normale naming
+        function greeting() {
+            console.log('hello');
+        }
+        greeting();
+        // hoisting not working here
+        const function1 = function greeting() {
+            console.log('hello');
+        };
+        function1();
+        // $$$$$$$$$$$$$$$$$$$$$$$$
+        const object1 = {
+            num: 2,
+            fun: function greeting(params) {
+                console.log('hello3');
+
+            },
+            fun1: function (params) {
+                console.log('Hi ,hello');
+
+            },
+
+        }
+
+        object1.fun();
+        object1.fun1();
+
+        // Function with param
+
+        function display(params) {
+            console.log(params);
+
+        }
+        display('hello world');
+
+        // function inside function (Callback)
+
+        function run(param) {
+            param();
+        }
+        run(function () {
+            console.log('hello4');
+
+        })
+
+        // SetTimeout run function after 3s
+        // setTimeout(function () {
+        //     console.log('timeout');
+
+        // }, 3000);
+
+        // console.log('next line');
+
+
+        // setInterval run function every 3s
+
+        // setInterval(function () {
+        //     console.log('interval');
+
+        // }, 3000);
+
+        // console.log('next line2');
+
+        const array = ['make dinner', 'wash dishes', 'watch youtube'];
+
+        array.forEach(function (value, index) {
+            if (value === 'wash dishes') {
+                return;
+            }
+            console.log(value);
+            console.log(index);
+
+        })
+
+
+    </script>
+</body>
+
+</html>
